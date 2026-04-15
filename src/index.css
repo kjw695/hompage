@@ -1,0 +1,10 @@
+/* src/index.css */
+@import "tailwindcss";
+
+/* 브라우저 기본 여백 제거 및 전체 높이 설정 */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
